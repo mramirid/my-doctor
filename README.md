@@ -21,18 +21,18 @@ $ expo fetch:android:keystore
 ## Screenshots
 
 <p float="left">
-  <img src="https://i.ibb.co/2hqbt5s/Screenshot-20210318-133124-My-Doctor.jpg" alt="Getting Started Screen" height="450" border="0">
-  <img src="https://i.ibb.co/Tq1hNB9/Screenshot-20210318-133533-My-Doctor.jpg" alt="Sign In Screen (Patient)" height="450" border="0">
-  <img src="https://i.ibb.co/7nfCppx/Screenshot-20210318-133226-My-Doctor.jpg" alt="Sign Up Screen (Patient)" height="450" border="0">
-  <img src="https://i.ibb.co/9VTm4xh/Screenshot-20210318-135025-Expo-Go.jpg" alt="Sign Up Screen (Doctor)" height="450" border="0">
-  <img src="https://i.ibb.co/gZQY8h4/Screenshot-20210318-133503-My-Doctor.jpg" alt="Upload Photo Screen (All User)" height="450" border="0">
-  <img src="https://i.ibb.co/PGdDL9P/Inked-Screenshot-20210318-132733-My-Doctor-LI.jpg" alt="Doctors Tab 1" height="450" border="0">
-  <img src="https://i.ibb.co/Sfg7384/Inked-Screenshot-20210318-132924-My-Doctor-LI.jpg" alt="Doctors Tab 2" height="450" border="0">
-  <img src="https://i.ibb.co/9p70gxD/Inked-Screenshot-20210318-132904-My-Doctor-LI.jpg" alt="Messages Tab" height="450" border="0">
-  <img src="https://i.ibb.co/jLmtnBd/Screenshot-20210318-132909-My-Doctor.jpg" alt="Hospitals Tab" height="450" border="0">
-  <img src="https://i.ibb.co/7KTt4kF/Screenshot-20210318-132742-My-Doctor.jpg" alt="View User Profile Screen" height="450" border="0">
-  <img src="https://i.ibb.co/BnPBmZB/Screenshot-20210318-134949-Expo-Go.jpg" alt="Edit User Profile Screen" height="450" border="0">
-  <img src="https://i.ibb.co/P53NZyq/Inked-Screenshot-20210318-132914-My-Doctor-LI.jpg" alt="List of Doctors by Category Screen" height="450" border="0">
-  <img src="https://i.ibb.co/h8B39V0/Screenshot-20210318-133010-My-Doctor.jpg" alt="View Doctor Profile Screen" height="450" border="0">
-  <img src="https://i.ibb.co/xqhTdQB/Screenshot-20210318-133714-My-Doctor.jpg" alt="Chat Room Screen" height="450" border="0">
+  <img src="./docs/screenshots/getting-started.jpg" alt="Getting Started Screen" height="450" border="0">
+  <img src="./docs/screenshots/patient-sign-in.jpg" alt="Sign In Screen (Patient)" height="450" border="0">
+  <img src="./docs/screenshots/patient-sign-up.jpg" alt="Sign Up Screen (Patient)" height="450" border="0">
+  <img src="./docs/screenshots/doctor-sign-up.jpg" alt="Sign Up Screen (Doctor)" height="450" border="0">
+  <img src="./docs/screenshots/upload-photo.png" alt="Upload Photo Screen (All User)" height="450" border="0">
+  <img src="./docs/screenshots/doctors-tab-1.png" alt="Doctors Tab 1" height="450" border="0">
+  <img src="./docs/screenshots/doctors-tab-2.png" alt="Doctors Tab 2" height="450" border="0">
+  <img src="./docs/screenshots/messages-tab.png" alt="Messages Tab" height="450" border="0">
+  <img src="./docs/screenshots/hospitals-tab.jpg" alt="Hospitals Tab" height="450" border="0">
+  <img src="./docs/screenshots/user-profile.png" alt="View User Profile Screen" height="450" border="0">
+  <img src="./docs/screenshots/edit-user-profile.png" alt="Edit User Profile Screen" height="450" border="0">
+  <img src="./docs/screenshots/doctors-by-category.png" alt="List of Doctors by Category Screen" height="450" border="0">
+  <img src="./docs/screenshots/doctor-profile.png" alt="View Doctor Profile Screen" height="450" border="0">
+  <img src="./docs/screenshots/chat-room.png" alt="Chat Room Screen" height="450" border="0">
 </p>
